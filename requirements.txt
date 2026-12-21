@@ -1,6 +1,6 @@
 fastapi==0.162.0
 grad-cam==1.5.7
-gradio==6.31.0
+gradio==6.32.0
 imagehash==4.3.2
 kaggle==2.2.5
 lime==0.2.0.1
